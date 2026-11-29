@@ -26,4 +26,4 @@ Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu jika terdapat p
 ## 6. Kontak
 Jika Anda memiliki pertanyaan terkait Kebijakan Privasi ini, silakan hubungi pengembang:
 - **Pengembang:** Abdul Rahman
-- **Email:** [ISI_DENGAN_EMAIL_PUBLIK_KAMU]
+- **Email:** @mr.abdulrahman.n.m@gmail.com
